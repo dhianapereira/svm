@@ -1,8 +1,9 @@
-// MIT License
-// Andrej Karpathy
-// Copyright (c) 2012 Andrej Karpathy
-// Original source: https://github.com/karpathy/svmjs
-// Full original license: licenses/svmjs-MIT.txt
+/*
+ * Portions adapted from svmjs by Andrej Karpathy.
+ * Copyright (c) 2012 Andrej Karpathy.
+ * Licensed under the MIT License; see licenses/svmjs-MIT.txt.
+ * Source: https://github.com/karpathy/svmjs
+ */
 
 var svmjs = (function (exports) {
   /*
