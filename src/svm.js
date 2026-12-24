@@ -1,5 +1,5 @@
 /*
- * Portions adapted from svmjs by Andrej Karpathy.
+ * Code from svmjs by Andrej Karpathy.
  * Copyright (c) 2012 Andrej Karpathy.
  * Licensed under the MIT License; see licenses/svmjs-MIT.txt.
  * Source: https://github.com/karpathy/svmjs
