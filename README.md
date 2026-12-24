@@ -23,6 +23,6 @@ Agora você pode acessar os resultados da predição do SVM.
 
 ## Código de terceiros
 
-O arquivo `src/svm.js` reutiliza e adapta código do projeto [svmjs](https://github.com/karpathy/svmjs), de Andrej Karpathy, copyright (c) 2012, licenciado sob a licença MIT. Os créditos existentes no código foram preservados e o texto integral da licença original está em [`licenses/svmjs-MIT.txt`](licenses/svmjs-MIT.txt).
+O arquivo `src/svm.js` reutiliza código do projeto [svmjs](https://github.com/karpathy/svmjs), de Andrej Karpathy, copyright (c) 2012, licenciado sob a licença MIT. Os créditos existentes no código foram preservados e o texto integral da licença original está em [`licenses/svmjs-MIT.txt`](licenses/svmjs-MIT.txt).
 
 O restante do projeto permanece sob a licença MIT indicada no arquivo [`LICENSE`](LICENSE). A licença do projeto não substitui as licenças aplicáveis ao código de terceiros ou ao dataset.
